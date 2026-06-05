@@ -1,0 +1,20 @@
+index.ts
+  s_19e297c414f9c1::t_29f150f3b5449e 681-704,727-731,742,755
+  s_19e297c414f9c1::t_5364e555f59a69 29-30,98-113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.3",
+  "base_commit_sha": "a6f637d37904bd01d5a3fe33851d40b57f12c27d",
+  "prompts": {},
+  "sessions": {
+    "s_19e297c414f9c1": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "019e98a4-570c-78f3-b485-deaaa4e6cdd1",
+        "model": "gpt-5.5"
+      },
+      "human_author": "Robert Hinckley <37898062+rhinck@users.noreply.github.com>"
+    }
+  }
+}
